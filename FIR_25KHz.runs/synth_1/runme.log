@@ -1,0 +1,523 @@
+
+*** Running vivado
+    with args -log FIR_TopLevel.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR_TopLevel.tcl
+
+
+****** Vivado v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source FIR_TopLevel.tcl -notrace
+Command: synth_design -top FIR_TopLevel -part xczu28dr-ffvg1517-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu28dr'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu28dr'
+INFO: [Common 17-1540] The version limit for your license is '2019.11' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for any updates or new releases.
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 26284 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 499.188 ; gain = 95.711
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'FIR_TopLevel' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:20]
+	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
+	Parameter DIFF_TERM bound to: 0 - type: bool 
+	Parameter DQS_BIAS bound to: FALSE - type: string 
+	Parameter IBUF_DELAY_VALUE bound to: 0 - type: string 
+	Parameter IBUF_LOW_PWR bound to: 1 - type: bool 
+	Parameter IFD_DELAY_VALUE bound to: AUTO - type: string 
+	Parameter IOSTANDARD bound to: DEFAULT - type: string 
+INFO: [Synth 8-113] binding component instance 'ibufds_inst' to cell 'IBUFDS' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:74]
+INFO: [Synth 8-113] binding component instance 'clk_buf' to cell 'BUFG' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:83]
+INFO: [Synth 8-3491] module 'clk_wiz_0' declared at 'C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/clk_wiz_0_stub.vhdl:5' bound to instance 'ClockWiZ' of component 'clk_wiz_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:88]
+INFO: [Synth 8-638] synthesizing module 'clk_wiz_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/clk_wiz_0_stub.vhdl:15]
+INFO: [Synth 8-3491] module 'DDS_Sweep' declared at 'C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:6' bound to instance 'DDS_Inst' of component 'DDS_Sweep' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:98]
+INFO: [Synth 8-638] synthesizing module 'DDS_Sweep' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:16]
+INFO: [Synth 8-3491] module 'dds_compiler_0' declared at 'C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/dds_compiler_0_stub.vhdl:5' bound to instance 'DDS_Sweep' of component 'dds_compiler_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:57]
+INFO: [Synth 8-638] synthesizing module 'dds_compiler_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/dds_compiler_0_stub.vhdl:16]
+WARNING: [Synth 8-6014] Unused sequential element m_axis_data_tready_Sig_reg was removed.  [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:75]
+WARNING: [Synth 8-6014] Unused sequential element chirp_loop_cntr_reg was removed.  [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:94]
+INFO: [Synth 8-256] done synthesizing module 'DDS_Sweep' (1#1) [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:16]
+INFO: [Synth 8-3491] module 'fir_compiler_0' declared at 'C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/fir_compiler_0_stub.vhdl:5' bound to instance 'FIR_IPcore' of component 'fir_compiler_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:107]
+INFO: [Synth 8-638] synthesizing module 'fir_compiler_0' [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/.Xil/Vivado-28520-DVANOFFICE-071/realtime/fir_compiler_0_stub.vhdl:17]
+INFO: [Synth 8-256] done synthesizing module 'FIR_TopLevel' (2#1) [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/FIR_TopLevel.vhd:20]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 555.168 ; gain = 151.691
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 555.168 ; gain = 151.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 555.168 ; gain = 151.691
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xczu28dr-ffvg1517-2-e
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/dds_compiler_0_4/dds_compiler_0/dds_compiler_0_in_context.xdc] for cell 'DDS_Inst/DDS_Sweep'
+Finished Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/dds_compiler_0_4/dds_compiler_0/dds_compiler_0_in_context.xdc] for cell 'DDS_Inst/DDS_Sweep'
+Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/clk_wiz_0_17/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'ClockWiZ'
+Finished Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/clk_wiz_0_17/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'ClockWiZ'
+Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/fir_compiler_0_1/fir_compiler_0/fir_compiler_0_in_context.xdc] for cell 'FIR_IPcore'
+Finished Parsing XDC File [c:/Users/fmabrouk/Documents/FPGA/FIR_SysGen/SysGenIP/ip/fir_compiler_0_1/fir_compiler_0/fir_compiler_0_in_context.xdc] for cell 'FIR_IPcore'
+Parsing XDC File [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc]
+WARNING: [Vivado 12-584] No ports matched 'resetn'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:7]
+WARNING: [Vivado 12-584] No ports matched 'LED_out3'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[0]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:17]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[1]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:18]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[2]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:19]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[3]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:20]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[4]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:21]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[5]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:22]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[6]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:23]
+WARNING: [Vivado 12-584] No ports matched 'ADC_Data_In[7]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:24]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[5]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:26]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[7]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:27]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[9]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:28]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[11]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:29]
+WARNING: [Vivado 12-584] No ports matched 'ChipSeclect_n'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:30]
+WARNING: [Vivado 12-584] No ports matched 'WriteEnable'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:31]
+WARNING: [Vivado 12-584] No ports matched 'Clk_6M25_Out'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:34]
+WARNING: [Vivado 12-507] No nets matched 'Clk_6M25_Out'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:35]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[10]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:38]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[10]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:39]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[8]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:40]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[8]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:41]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[6]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:42]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[6]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:43]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[4]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:44]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[4]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:45]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[3]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:46]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[3]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:47]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[2]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:48]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[2]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:49]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[1]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:50]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[1]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:51]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[0]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:52]
+WARNING: [Vivado 12-584] No ports matched 'Dac_Out[0]'. [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc:53]
+Finished Parsing XDC File [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/FIR_TopLevel_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/UCF/ucf.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/FIR_TopLevel_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/FIR_TopLevel_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1546.324 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1546.324 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  BUFG => BUFGCE: 1 instances
+  IBUFDS => IBUFDS (DIFFINBUF, IBUFCTRL): 1 instances
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1546.324 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1546.324 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1546.324 ; gain = 1142.848
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu28dr-ffvg1517-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1546.324 ; gain = 1142.848
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for DDS_Inst/DDS_Sweep. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for ClockWiZ. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for FIR_IPcore. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1546.324 ; gain = 1142.848
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "s_axis_phase_tvalid_sig" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "period_wait_cnt" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "freq_phase_incr" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "s_axis_phase_tdata_Sig" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "FreqSweepCnt" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "FreqSweepCnt" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "FIR_sample_valid_in" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1546.324 ; gain = 1142.848
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Multipliers : 
+	                32x32  Multipliers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   7 Input     32 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   7 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 10    
+	   7 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module FIR_TopLevel 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module DDS_Sweep 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	                1 Bit    Registers := 1     
++---Multipliers : 
+	                32x32  Multipliers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   7 Input     32 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   7 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 9     
+	   7 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 4272 (col length:192)
+BRAMs: 2160 (col length: RAMB18 192 RAMB36 96)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5544] ROM "FIR_sample_valid_in" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5545] ROM "DDS_Inst/FreqSweepCnt" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "DDS_Inst/s_axis_phase_tvalid_sig" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "DDS_Inst/freq_phase_incr" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:98]
+DSP Report: Generating DSP DDS_Inst/freq_phase_incr0, operation Mode is: A*B.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: Generating DSP DDS_Inst/freq_phase_incr0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: Generating DSP DDS_Inst/freq_phase_incr0, operation Mode is: A*B.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: Generating DSP DDS_Inst/freq_phase_incr0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+DSP Report: operator DDS_Inst/freq_phase_incr0 is absorbed into DSP DDS_Inst/freq_phase_incr0.
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[17]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[18]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[19]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[20]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[21]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[22]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[23]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[24]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[25]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[26]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[27]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[28]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[29]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[30]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[31]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[0]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[0]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[2]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[1]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[7]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[2]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[3]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[3]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[4]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[4]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[5]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[5]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[6]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[6]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[8]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[7]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[9]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[8]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[10]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[9]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[11]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[10]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[12]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\DDS_Inst/PhaseIncrConstant_reg[11] )
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[12]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[13]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[13]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[14]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[14]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[15]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/PhaseIncrConstant_reg[15]' (FDE) to 'DDS_Inst/PhaseIncrConstant_reg[16]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\DDS_Inst/PhaseIncrConstant_reg[16] )
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[31]' (FDC) to 'DDS_Inst/state_reg[30]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[30]' (FDC) to 'DDS_Inst/state_reg[29]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[29]' (FDC) to 'DDS_Inst/state_reg[28]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[28]' (FDC) to 'DDS_Inst/state_reg[27]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[27]' (FDC) to 'DDS_Inst/state_reg[26]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[26]' (FDC) to 'DDS_Inst/state_reg[25]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[25]' (FDC) to 'DDS_Inst/state_reg[24]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[24]' (FDC) to 'DDS_Inst/state_reg[23]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[23]' (FDC) to 'DDS_Inst/state_reg[22]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[22]' (FDC) to 'DDS_Inst/state_reg[21]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[21]' (FDC) to 'DDS_Inst/state_reg[20]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[20]' (FDC) to 'DDS_Inst/state_reg[19]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[19]' (FDC) to 'DDS_Inst/state_reg[18]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[18]' (FDC) to 'DDS_Inst/state_reg[17]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[17]' (FDC) to 'DDS_Inst/state_reg[16]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[16]' (FDC) to 'DDS_Inst/state_reg[15]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[15]' (FDC) to 'DDS_Inst/state_reg[14]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[14]' (FDC) to 'DDS_Inst/state_reg[13]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[13]' (FDC) to 'DDS_Inst/state_reg[12]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[12]' (FDC) to 'DDS_Inst/state_reg[11]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[11]' (FDC) to 'DDS_Inst/state_reg[10]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[10]' (FDC) to 'DDS_Inst/state_reg[9]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[9]' (FDC) to 'DDS_Inst/state_reg[8]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[8]' (FDC) to 'DDS_Inst/state_reg[7]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[7]' (FDC) to 'DDS_Inst/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[6]' (FDC) to 'DDS_Inst/state_reg[5]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[5]' (FDC) to 'DDS_Inst/state_reg[4]'
+INFO: [Synth 8-3886] merging instance 'DDS_Inst/state_reg[4]' (FDC) to 'DDS_Inst/state_reg[3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\DDS_Inst/state_reg[3] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 1546.324 ; gain = 1142.848
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping  Report (see note below)
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name  | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|FIR_TopLevel | A*B            | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|FIR_TopLevel | (PCIN>>17)+A*B | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|FIR_TopLevel | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|FIR_TopLevel | (PCIN>>17)+A*B | 18     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'ClockWiZ/clk_in1' to pin 'clk_buf/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'ClockWiZ/clk_out1' to pin 'ClockWiZ/bbstub_clk_out1/O'
+INFO: [Synth 8-5783] Moving clock source from hierarchical pin 'ClockWiZ/clk_in1' to 'clk_buf/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'ClockWiZ/clk_out2' to pin 'ClockWiZ/bbstub_clk_out2/O'
+INFO: [Synth 8-5783] Moving clock source from hierarchical pin 'ClockWiZ/clk_in1' to 'clk_buf/O'
+INFO: [Synth 8-5819] Moved 3 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:40 . Memory (MB): peak = 1952.582 ; gain = 1549.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:31 ; elapsed = 00:00:40 . Memory (MB): peak = 1978.488 ; gain = 1575.012
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/VHDL/DDS.vhd:73]
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:31 ; elapsed = 00:00:40 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+---------------+----------+
+|      |BlackBox name  |Instances |
++------+---------------+----------+
+|1     |clk_wiz_0      |         1|
+|2     |fir_compiler_0 |         1|
+|3     |dds_compiler_0 |         1|
++------+---------------+----------+
+
+Report Cell Usage: 
++------+----------------------+------+
+|      |Cell                  |Count |
++------+----------------------+------+
+|1     |clk_wiz_0_bbox_0      |     1|
+|2     |dds_compiler_0_bbox_1 |     1|
+|3     |fir_compiler_0_bbox_2 |     1|
+|4     |BUFG                  |     1|
+|5     |CARRY8                |    12|
+|6     |DSP_ALU               |     3|
+|7     |DSP_A_B_DATA          |     3|
+|8     |DSP_C_DATA            |     3|
+|9     |DSP_MULTIPLIER        |     3|
+|10    |DSP_M_DATA            |     3|
+|11    |DSP_OUTPUT            |     3|
+|12    |DSP_PREADD            |     3|
+|13    |DSP_PREADD_DATA       |     3|
+|14    |LUT1                  |     2|
+|15    |LUT2                  |    79|
+|16    |LUT3                  |     5|
+|17    |LUT4                  |     7|
+|18    |LUT5                  |     6|
+|19    |LUT6                  |     2|
+|20    |FDCE                  |    71|
+|21    |FDRE                  |    64|
+|22    |IBUF                  |     1|
+|23    |IBUFDS                |     1|
+|24    |OBUF                  |    16|
++------+----------------------+------+
+
+Report Instance Areas: 
++------+------------------------+--------------------------------------+------+
+|      |Instance                |Module                                |Cells |
++------+------------------------+--------------------------------------+------+
+|1     |top                     |                                      |   353|
+|2     |  DDS_Inst              |DDS_Sweep                             |   283|
+|3     |    freq_phase_incr0    |\DDS_Inst/freq_phase_incr0_funnel     |     8|
+|4     |    freq_phase_incr0__0 |\DDS_Inst/freq_phase_incr0_funnel__1  |     8|
+|5     |    freq_phase_incr0__1 |\DDS_Inst/freq_phase_incr0_funnel__2  |     8|
++------+------------------------+--------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:28 . Memory (MB): peak = 1979.805 ; gain = 585.172
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 1979.805 ; gain = 1576.328
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2008.496 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 6 instances were transformed.
+  BUFG => BUFGCE: 1 instances
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD_DATA, DSP_PREADD): 3 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 1 instances
+  IBUFDS => IBUFDS (DIFFINBUF, IBUFCTRL): 1 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+114 Infos, 37 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:46 . Memory (MB): peak = 2008.496 ; gain = 1605.020
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2008.496 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/fmabrouk/Documents/GitHub/FIR_25KHz/FIR_25KHz.runs/synth_1/FIR_TopLevel.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file FIR_TopLevel_utilization_synth.rpt -pb FIR_TopLevel_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 18 12:12:58 2025...

@@ -1,0 +1,4 @@
+Running: xsim.dir/FIR_TopLevel_behav/xsimk.exe -simmode gui -wdb FIR_TopLevel_behav.wdb -simrunnum 0 -socket 58942
+Design successfully loaded
+Design Loading Memory Usage: 17020 KB (Peak: 17020 KB)
+Design Loading CPU Usage: 77 ms

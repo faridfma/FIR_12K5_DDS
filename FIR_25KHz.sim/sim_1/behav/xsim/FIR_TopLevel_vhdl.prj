@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../../FPGA/FIR_SysGen/SysGenIP/ip/fir_compiler_0_1/sim/fir_compiler_0.vhd" \
+"../../../../../../FPGA/FIR_SysGen/SysGenIP/ip/dds_compiler_0_4/sim/dds_compiler_0.vhd" \
+"../../../../VHDL/DDS.vhd" \
+"../../../../VHDL/FIR_TopLevel.vhd" \
+
+# Do not sort compile order
+nosort

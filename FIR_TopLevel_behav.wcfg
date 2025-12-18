@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="FIR_TopLevel_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="FIR_TopLevel" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="6600000000001fs"></ZoomEndTime>
+      <Cursor1Time time="1060000000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="129"></NameColumnWidth>
+      <ValueColumnWidth column_width="147"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wave_markers>
+      <marker time="835000000000" label="" />
+   </wave_markers>
+   <wvobject fp_name="/FIR_TopLevel/FIR_IPcore/s_axis_data_tdata" type="array">
+      <obj_property name="ElementShortName">s_axis_data_tdata[15:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_data_tdata[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/FIR_Out" type="array">
+      <obj_property name="ElementShortName">FIR_Out[23:0]</obj_property>
+      <obj_property name="ObjectShortName">FIR_Out[23:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/clk_p" type="logic">
+      <obj_property name="ElementShortName">clk_p</obj_property>
+      <obj_property name="ObjectShortName">clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/clk_n" type="logic">
+      <obj_property name="ElementShortName">clk_n</obj_property>
+      <obj_property name="ObjectShortName">clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/clk_aux" type="logic">
+      <obj_property name="ElementShortName">clk_aux</obj_property>
+      <obj_property name="ObjectShortName">clk_aux</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/Clk_6p25MHz" type="logic">
+      <obj_property name="ElementShortName">Clk_6p25MHz</obj_property>
+      <obj_property name="ObjectShortName">Clk_6p25MHz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/Clk_100MHz" type="logic">
+      <obj_property name="ElementShortName">Clk_100MHz</obj_property>
+      <obj_property name="ObjectShortName">Clk_100MHz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/lockedSig" type="logic">
+      <obj_property name="ElementShortName">lockedSig</obj_property>
+      <obj_property name="ObjectShortName">lockedSig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_data_tvalid_out" type="logic">
+      <obj_property name="ElementShortName">DDS_data_tvalid_out</obj_property>
+      <obj_property name="ObjectShortName">DDS_data_tvalid_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_data_tdata_out" type="array">
+      <obj_property name="ElementShortName">DDS_data_tdata_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">DDS_data_tdata_out[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/FIR_IPcore/m_axis_data_tdata" type="array">
+      <obj_property name="ElementShortName">m_axis_data_tdata[47:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tdata[47:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/FIR_IPcore/s_axis_data_tready" type="logic">
+      <obj_property name="ElementShortName">s_axis_data_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_data_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/FIR_sample_valid_in" type="logic">
+      <obj_property name="ElementShortName">FIR_sample_valid_in</obj_property>
+      <obj_property name="ObjectShortName">FIR_sample_valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/FIR_IPcore/m_axis_data_tvalid" type="logic">
+      <obj_property name="ElementShortName">m_axis_data_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_Inst/s_axis_phase_tvalid_sig" type="logic">
+      <obj_property name="ElementShortName">s_axis_phase_tvalid_sig</obj_property>
+      <obj_property name="ObjectShortName">s_axis_phase_tvalid_sig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_Inst/m_axis_data_tready_Sig" type="logic">
+      <obj_property name="ElementShortName">m_axis_data_tready_Sig</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tready_Sig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_Inst/m_axis_data_tvalid_Sig" type="logic">
+      <obj_property name="ElementShortName">m_axis_data_tvalid_Sig</obj_property>
+      <obj_property name="ObjectShortName">m_axis_data_tvalid_Sig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FIR_TopLevel/DDS_Inst/FreqSweepCnt" type="other">
+      <obj_property name="ElementShortName">FreqSweepCnt</obj_property>
+      <obj_property name="ObjectShortName">FreqSweepCnt</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+</wave_config>
